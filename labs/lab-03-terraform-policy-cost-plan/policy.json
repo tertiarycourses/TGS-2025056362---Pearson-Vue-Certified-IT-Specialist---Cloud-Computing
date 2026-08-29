@@ -1,0 +1,8 @@
+{
+  "deny_public": true,
+  "required_tags": [
+    "owner",
+    "environment"
+  ],
+  "monthly_cost_ceiling_sgd": 120
+}

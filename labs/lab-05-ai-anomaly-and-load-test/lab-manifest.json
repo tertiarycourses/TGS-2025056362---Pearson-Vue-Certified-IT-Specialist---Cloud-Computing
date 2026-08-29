@@ -1,0 +1,14 @@
+{
+  "lab_id": 5,
+  "slug": "ai-anomaly-and-load-test",
+  "required_files": [
+    "README.md",
+    "README.pdf",
+    "prompt.txt",
+    "data.csv",
+    "evidence.txt",
+    "runner.py",
+    "verify.py",
+    "run-report.json"
+  ]
+}

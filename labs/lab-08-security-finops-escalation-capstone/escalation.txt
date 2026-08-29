@@ -1,0 +1,1 @@
+Issue: cross-account identity trust remains unresolved. Impact: automated handoff cannot authenticate. Evidence: findings.json and post-check.json. Authority required: security-platform owner. Safe state: cross-account integration disabled.

@@ -1,0 +1,1 @@
+Compare the supplied IaC alternatives against policy, availability, utilisation and cost evidence. Return a recommendation with rejected options and residual risk.

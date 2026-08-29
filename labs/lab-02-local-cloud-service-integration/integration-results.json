@@ -1,0 +1,19 @@
+{
+  "missing": [],
+  "mode": "static-sandbox",
+  "status": "PASS",
+  "tests": [
+    {
+      "status": "PASS",
+      "test": "config_has_three_services"
+    },
+    {
+      "status": "PASS",
+      "test": "secret_is_environment_reference"
+    },
+    {
+      "status": "PASS",
+      "test": "dependency_failure_is_observable"
+    }
+  ]
+}

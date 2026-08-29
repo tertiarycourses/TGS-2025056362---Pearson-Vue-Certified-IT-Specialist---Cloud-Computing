@@ -1,0 +1,4 @@
+{
+  "note": "Run docker compose for live evidence when Docker is available.",
+  "status": "PASS"
+}

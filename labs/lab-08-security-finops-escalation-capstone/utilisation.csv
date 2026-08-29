@@ -1,0 +1,2 @@
+resource,cpu_p95,memory_p95,recovery_role
+compute-lab,6,18,secondary

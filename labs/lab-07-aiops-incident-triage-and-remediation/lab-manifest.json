@@ -1,0 +1,18 @@
+{
+  "lab_id": 7,
+  "slug": "aiops-incident-triage-and-remediation",
+  "required_files": [
+    "README.md",
+    "README.pdf",
+    "prompt.txt",
+    "data.csv",
+    "evidence.txt",
+    "runner.py",
+    "verify.py",
+    "alerts.json",
+    "changes.csv",
+    "hypothesis-register.csv",
+    "escalation.txt",
+    "run-report.json"
+  ]
+}

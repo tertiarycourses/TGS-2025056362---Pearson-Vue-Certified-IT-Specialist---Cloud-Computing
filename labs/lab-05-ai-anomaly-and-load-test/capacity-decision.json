@@ -1,0 +1,5 @@
+{
+  "guardrail": "P95 latency and DB wait must remain within SLO",
+  "reviewer": "learner",
+  "scale_trigger_rps": 208
+}

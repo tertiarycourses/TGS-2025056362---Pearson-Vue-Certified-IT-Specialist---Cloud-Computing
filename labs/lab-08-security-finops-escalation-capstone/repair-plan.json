@@ -1,0 +1,24 @@
+{
+  "approved_findings": [
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "repaired_config": {
+    "compute": {
+      "monthly_cost_sgd": 84,
+      "recovery_role": "secondary",
+      "schedule": "weekdays-08:00-20:00",
+      "utilisation_pct": 6
+    },
+    "identity": {
+      "expires": null,
+      "role": "application-operator"
+    },
+    "storage": {
+      "encrypted": true,
+      "public": false
+    }
+  },
+  "residual_issue": "cross-account identity trust requires security owner authority"
+}

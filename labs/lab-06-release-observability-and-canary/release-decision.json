@@ -1,0 +1,8 @@
+{
+  "artifact_digest": "sha256:synthetic-candidate-006",
+  "candidate_error_rate": 0.038,
+  "candidate_p95_ms": 620.0,
+  "decision": "ROLLBACK",
+  "reason": "deterministic SLO gate",
+  "release_id": "REL-006"
+}

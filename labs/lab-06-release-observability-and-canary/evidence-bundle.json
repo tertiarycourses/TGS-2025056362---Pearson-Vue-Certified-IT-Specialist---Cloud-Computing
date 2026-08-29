@@ -1,0 +1,10 @@
+{
+  "bundle_hash": "740590afc9b78902c1d51f1cb70c9a451a6ae1738e85cd69e2edfc0bdd1d78d3",
+  "files": [
+    "release-manifest.json",
+    "canary-metrics.csv",
+    "trace.json",
+    "release-decision.json"
+  ],
+  "release_id": "REL-006"
+}

@@ -1,0 +1,4 @@
+timestamp,service,signal,value,change_id,severity
+10:00,checkout,deployment,2.15.0,CHG-17,info
+10:16,checkout,error_rate,0.082,CHG-17,critical
+10:16,db,pool_wait_ms,710,CHG-17,high

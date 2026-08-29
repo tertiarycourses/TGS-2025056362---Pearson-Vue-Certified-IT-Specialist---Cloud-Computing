@@ -1,0 +1,29 @@
+{
+  "after": [
+    2,
+    100.0
+  ],
+  "before": [
+    2,
+    100.0
+  ],
+  "status": "PASS",
+  "tests": [
+    {
+      "status": "PASS",
+      "test": "email_column_created"
+    },
+    {
+      "status": "PASS",
+      "test": "order_count_unchanged"
+    },
+    {
+      "status": "PASS",
+      "test": "order_total_unchanged"
+    },
+    {
+      "status": "PASS",
+      "test": "rollback_completed"
+    }
+  ]
+}

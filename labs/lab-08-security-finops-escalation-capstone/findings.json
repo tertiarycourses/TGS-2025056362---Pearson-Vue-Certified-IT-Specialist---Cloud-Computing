@@ -1,0 +1,19 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "repair": "set storage.public=false",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "F2",
+      "repair": "set least-privilege role",
+      "severity": "HIGH"
+    },
+    {
+      "id": "F3",
+      "repair": "schedule non-production shutdown",
+      "severity": "MEDIUM"
+    }
+  ]
+}

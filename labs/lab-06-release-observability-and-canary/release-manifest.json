@@ -1,0 +1,6 @@
+{
+  "release_id": "REL-006",
+  "commit_sha": "a1b2c3d",
+  "artifact_digest": "sha256:synthetic-candidate-006",
+  "environment": "canary"
+}

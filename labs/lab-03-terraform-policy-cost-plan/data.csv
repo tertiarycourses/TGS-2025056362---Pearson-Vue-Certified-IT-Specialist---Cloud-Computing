@@ -1,0 +1,4 @@
+resource,monthly_cost,cpu_p95,availability,policy_status
+web-small,28,42,single-zone,PASS
+web-ha,74,31,multi-zone,PASS
+db-public,52,55,single-zone,FAIL

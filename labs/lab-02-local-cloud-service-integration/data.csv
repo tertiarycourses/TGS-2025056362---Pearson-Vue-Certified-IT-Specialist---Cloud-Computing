@@ -1,0 +1,4 @@
+service,port,dependency,health_path,expected
+web,8080,"db,cache",/health,200
+db,5432,none,pg_isready,accepting
+cache,6379,none,PING,PONG

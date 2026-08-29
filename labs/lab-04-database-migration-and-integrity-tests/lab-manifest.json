@@ -1,0 +1,17 @@
+{
+  "lab_id": 4,
+  "slug": "database-migration-and-integrity-tests",
+  "required_files": [
+    "README.md",
+    "README.pdf",
+    "prompt.txt",
+    "data.csv",
+    "evidence.txt",
+    "runner.py",
+    "verify.py",
+    "migration.sql",
+    "rollback.sql",
+    "old_query.sql",
+    "run-report.json"
+  ]
+}

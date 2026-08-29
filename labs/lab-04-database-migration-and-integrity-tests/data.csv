@@ -1,0 +1,4 @@
+test_id,layer,expected,actual,status
+DB1,schema,email column nullable,pending,NOT_RUN
+DB2,integrity,order total unchanged,pending,NOT_RUN
+DB3,rollback,old app query passes,pending,NOT_RUN

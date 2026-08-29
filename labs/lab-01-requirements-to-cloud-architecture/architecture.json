@@ -1,0 +1,33 @@
+{
+  "architecture_id": "ARCH-001",
+  "data": "encrypted managed relational database",
+  "deployment": "Singapore-region managed platform",
+  "identity": "least-privilege workload identity",
+  "network": "private application and data subnets",
+  "recovery": {
+    "failure_domains": 2,
+    "rpo_minutes": 5,
+    "rto_minutes": 30
+  },
+  "requirements": [
+    {
+      "component": "architecture-control",
+      "id": "R1",
+      "test": "TEST-R1"
+    },
+    {
+      "component": "architecture-control",
+      "id": "R2",
+      "test": "TEST-R2"
+    },
+    {
+      "component": "architecture-control",
+      "id": "R3",
+      "test": "TEST-R3"
+    }
+  ],
+  "validation": {
+    "coverage": 1.0,
+    "missing_fields": []
+  }
+}

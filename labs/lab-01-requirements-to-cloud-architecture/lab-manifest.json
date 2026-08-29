@@ -1,0 +1,16 @@
+{
+  "lab_id": 1,
+  "slug": "requirements-to-cloud-architecture",
+  "required_files": [
+    "README.md",
+    "README.pdf",
+    "prompt.txt",
+    "data.csv",
+    "evidence.txt",
+    "runner.py",
+    "verify.py",
+    "decision-matrix.csv",
+    "architecture-template.json",
+    "run-report.json"
+  ]
+}

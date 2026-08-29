@@ -1,0 +1,20 @@
+{
+  "resources": [
+    {
+      "name": "web",
+      "public": false,
+      "tags": {
+        "owner": "platform",
+        "environment": "lab"
+      }
+    },
+    {
+      "name": "database",
+      "public": false,
+      "tags": {
+        "owner": "data",
+        "environment": "lab"
+      }
+    }
+  ]
+}

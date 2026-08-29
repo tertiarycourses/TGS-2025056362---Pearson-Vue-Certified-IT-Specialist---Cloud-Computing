@@ -1,0 +1,5 @@
+Observed command:
+Observed result:
+Threshold or rule:
+Decision and owner:
+Unresolved issue or escalation:

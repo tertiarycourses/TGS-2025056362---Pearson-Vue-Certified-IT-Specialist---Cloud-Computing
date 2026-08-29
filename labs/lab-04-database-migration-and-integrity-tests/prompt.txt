@@ -1,0 +1,1 @@
+Review migration.sql and rollback.sql for backward compatibility, data-loss risk, transaction boundaries and validation gaps. Return test suggestions only.

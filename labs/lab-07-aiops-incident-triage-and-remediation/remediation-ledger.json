@@ -1,0 +1,17 @@
+{
+  "approval": {
+    "payload_hash": "1a1fdcef1836dad57b8224aa00393dcf97b01c0d29c5d55d69ca1b9d14594619",
+    "reviewer": "learner"
+  },
+  "dry_run": {
+    "action": "rollback checkout to 2.14.3",
+    "incident_hash": "7a1c814557004e0cbb20b0687907e83fa65cb410da3b9cbdbe8bec037a0b22d5",
+    "reversible": true,
+    "scope": "checkout service"
+  },
+  "verification": {
+    "db_wait_ms": 28,
+    "error_rate": 0.006,
+    "status": "RECOVERED"
+  }
+}

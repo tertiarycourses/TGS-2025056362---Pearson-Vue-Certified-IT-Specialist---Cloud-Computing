@@ -1,0 +1,11 @@
+{
+  "breach_count": 1,
+  "dominant_signal": "db_wait_ms",
+  "hypothesis": "database connection contention",
+  "next_test": "increase pool queue visibility without changing database limit",
+  "saturation_knee_rps": 260.0,
+  "slo": {
+    "error_rate_max": 0.02,
+    "p95_ms_max": 500
+  }
+}

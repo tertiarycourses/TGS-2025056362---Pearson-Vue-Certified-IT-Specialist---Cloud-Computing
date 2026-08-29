@@ -1,0 +1,5 @@
+{
+  "deny_public_storage": true,
+  "deny_permanent_admin": true,
+  "minimum_recovery_capacity": 1
+}

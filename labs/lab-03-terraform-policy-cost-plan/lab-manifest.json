@@ -1,0 +1,18 @@
+{
+  "lab_id": 3,
+  "slug": "terraform-policy-cost-plan",
+  "required_files": [
+    "README.md",
+    "README.pdf",
+    "prompt.txt",
+    "data.csv",
+    "evidence.txt",
+    "runner.py",
+    "verify.py",
+    "main.tf",
+    "policy.json",
+    "plan-input.json",
+    "cost-model.csv",
+    "run-report.json"
+  ]
+}

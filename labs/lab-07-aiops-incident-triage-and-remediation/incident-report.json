@@ -1,0 +1,22 @@
+{
+  "correlated_change": "CHG-17",
+  "incident_id": "INC-007",
+  "next_test": "compare pool wait before and after bounded rollback",
+  "top_hypothesis": "new release increased database connection demand",
+  "unique_signals": [
+    {
+      "change_id": "CHG-17",
+      "service": "checkout",
+      "signal": "error_rate",
+      "time": "10:17",
+      "value": 0.082
+    },
+    {
+      "change_id": "CHG-17",
+      "service": "db",
+      "signal": "pool_wait_ms",
+      "time": "10:16",
+      "value": 710
+    }
+  ]
+}

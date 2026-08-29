@@ -1,0 +1,1 @@
+Review the supplied compose configuration for integration, secret-handling, persistence, health checks and least exposure. Return findings only; do not invent credentials.

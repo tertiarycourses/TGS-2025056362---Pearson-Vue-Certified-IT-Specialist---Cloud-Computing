@@ -1,0 +1,18 @@
+{
+  "lab_id": 2,
+  "slug": "local-cloud-service-integration",
+  "required_files": [
+    "README.md",
+    "README.pdf",
+    "prompt.txt",
+    "data.csv",
+    "evidence.txt",
+    "runner.py",
+    "verify.py",
+    "environment.example",
+    "docker-compose.yml",
+    "app/Dockerfile",
+    "app/app.py",
+    "run-report.json"
+  ]
+}

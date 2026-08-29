@@ -1,0 +1,15 @@
+{
+  "storage": {
+    "public": true,
+    "encrypted": true
+  },
+  "identity": {
+    "role": "admin",
+    "expires": null
+  },
+  "compute": {
+    "utilisation_pct": 6,
+    "monthly_cost_sgd": 84,
+    "recovery_role": "secondary"
+  }
+}

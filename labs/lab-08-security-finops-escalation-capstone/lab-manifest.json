@@ -1,0 +1,19 @@
+{
+  "lab_id": 8,
+  "slug": "security-finops-escalation-capstone",
+  "required_files": [
+    "README.md",
+    "README.pdf",
+    "prompt.txt",
+    "data.csv",
+    "evidence.txt",
+    "runner.py",
+    "verify.py",
+    "cloud-config.json",
+    "policy.json",
+    "billing.csv",
+    "utilisation.csv",
+    "escalation.txt",
+    "run-report.json"
+  ]
+}

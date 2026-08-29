@@ -1,85 +1,62 @@
-# TGS-2025056362 - Pearson Vue Certified IT Specialist - Cloud Computing
+# AI for Cloud Computing
 
-Hands-on Pearson VUE Certified IT Specialist Cloud Computing labs covering cloud concepts, service models, deployment models, shared responsibility, compute, storage, networking, identity and access, security, cost management, monitoring, high availability, migration planning, and certification readiness.
+Build, test and troubleshoot secure cloud environments with evidence-governed AI assistance, infrastructure controls and hands-on local labs.
 
-## Course Information
+| Course detail | Information |
+|---|---|
+| Course code | `TGS-2025056362` |
+| Programme | WSQ |
+| TSC | `ICT-DIT-3020-1.1 — Cloud Computing` |
+| Duration | 2 days / 16 training hours |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/ai-for-cloud-computing.html) |
+| Funding | Up to 70% support. Eligibility and terms apply; see the current course page. |
+| Courseware version | v2.0 |
 
-- **Course Code:** TGS-2025056362
-- **Course Title:** Pearson Vue Certified IT Specialist - Cloud Computing
-- **Course Registration:** [WSQ Pearson Vue Certified IT Specialist - Cloud Computing](https://www.tertiarycourses.com.sg/wsq-pearson-vue-certified-it-specialist-cloud-computing.html)
-- **Certification Reference:** [Pearson VUE IT Exam Resources](https://www.pearsonvue.com/us/en/it-exam-resources.html)
+## About the course
 
-## Lab Guide
+This course develops practical cloud implementation capability across environment setup, service integration, installation and database testing, observability, AIOps diagnosis, security, quality and cost control. AI is used to propose and critique options; deterministic tests and named human decisions establish whether a cloud change is acceptable.
 
-Start with the detailed learner guide:
+## Learning outcomes
 
-- [Learner Guide - Pearson Vue Certified IT Specialist Cloud Computing](LG-Pearson-Vue-Certified-IT-Specialist-Cloud-Computing.md)
+By the end of the course, learners can:
+
+1. Set up cloud environments aligned with user needs using relevant integration techniques and testing methods.
+2. Run installation and database tests to identify and troubleshoot potential cloud deployment issues.
+3. Resolve implementation problems using diagnostic tools while adhering to security and quality standards.
+
+## Topics covered
+
+1. AI-Assisted Cloud Environment Setup and Service Integration
+2. AI-Powered Cloud Deployment, Installation and Database Testing
+3. AI-Assisted Cloud Troubleshooting, Security and Quality Management
 
 ## Labs
 
-| Lab | Title | Focus |
-| --- | --- | --- |
-| 01 | [Cloud Computing Foundations and Certification Path](labs/lab-01-cloud-computing-foundations-certification-path.md) | Cloud concepts, benefits, risks, vocabulary |
-| 02 | [Service Models, Deployment Models, and Shared Responsibility](labs/lab-02-service-deployment-models-shared-responsibility.md) | IaaS, PaaS, SaaS, public, private, hybrid, responsibility |
-| 03 | [Cloud Account, Region, Resource, and Tag Planning](labs/lab-03-cloud-account-region-resource-tag-planning.md) | Account setup plan, regions, naming, tagging |
-| 04 | [Compute Services and Workload Placement](labs/lab-04-compute-services-workload-placement.md) | VMs, containers, serverless, scaling choices |
-| 05 | [Cloud Storage, Databases, Backup, and Lifecycle](labs/lab-05-storage-databases-backup-lifecycle.md) | Object, block, file, databases, retention |
-| 06 | [Networking, Connectivity, DNS, and Load Balancing](labs/lab-06-networking-connectivity-dns-load-balancing.md) | VPC/VNet concepts, subnets, routing, DNS |
-| 07 | [Identity, Access Management, and Security Controls](labs/lab-07-identity-access-security-controls.md) | IAM, least privilege, MFA, secrets, encryption |
-| 08 | [Cost Management, Governance, and Compliance](labs/lab-08-cost-management-governance-compliance.md) | Budgets, tags, policies, compliance checklist |
-| 09 | [Monitoring, Availability, Incident Response, and DR](labs/lab-09-monitoring-availability-incident-response-dr.md) | Metrics, logs, alerts, backups, recovery |
-| 10 | [Capstone: Cloud Migration Plan and Certification Readiness](labs/lab-10-capstone-cloud-migration-certification-readiness.md) | End-to-end design, review, exam checklist |
+Each lab is independent and self-contained, with a detailed Markdown/PDF guide, synthetic data, bounded AI-review prompt, credential-free runner and deterministic verifier.
 
-## Tools
+1. [Turn Requirements into a Tested Cloud Architecture](labs/lab-01-requirements-to-cloud-architecture/README.md)
+2. [Deploy a Local Cloud Service Integration Sandbox](labs/lab-02-local-cloud-service-integration/README.md)
+3. [Validate an Infrastructure-as-Code Plan with Policy and Cost Gates](labs/lab-03-terraform-policy-cost-plan/README.md)
+4. [Run Database Migration and Integrity Tests](labs/lab-04-database-migration-and-integrity-tests/README.md)
+5. [Detect a Cloud Performance Anomaly and Validate Capacity](labs/lab-05-ai-anomaly-and-load-test/README.md)
+6. [Gate a Canary Release with Observability Evidence](labs/lab-06-release-observability-and-canary/README.md)
+7. [Triage an AIOps Incident and Execute a Bounded Remediation](labs/lab-07-aiops-incident-triage-and-remediation/README.md)
+8. [Remediate Security and Cost Risk, Then Escalate the Residual Issue](labs/lab-08-security-finops-escalation-capstone/README.md)
 
-The labs can be completed with free or documentation-based tools:
+## Public package
 
-- Free cloud account or sandbox if provided by the instructor
-- Cloud provider calculators and architecture icon libraries
-- diagrams.net for architecture diagrams
-- Spreadsheet tool for cost and inventory worksheets
-- Text editor such as Visual Studio Code
+- Editable 200-slide PowerPoint deck and learner-slide PDF
+- Detailed Learner Guide in DOCX, PDF and Markdown
+- Two-day Lesson Plan in DOCX and PDF
+- Eight self-contained, runnable lab folders
 
-See [Lab Tools and Setup](labs/tools.md) for setup guidance.
+Use the slide deck for visual mechanism explanations. Use the Learner Guide and each lab's `README.md` or `README.pdf` for detailed procedures, commands, troubleshooting and acceptance checks.
 
-## Learning Outcomes
+## Distribution boundary
 
-After completing the labs, learners should be able to:
+This public repository contains learner-safe courseware and synthetic lab assets only. Formal assessment papers, trainer answer keys, credentials, local environment files, source references, QA renders and private publication tooling are intentionally excluded. Registered learners receive assessment instructions through the authorised LMS route.
 
-- Explain cloud computing benefits, tradeoffs, and common vocabulary.
-- Compare IaaS, PaaS, SaaS, public cloud, private cloud, and hybrid cloud.
-- Plan cloud regions, resources, naming, and tags.
-- Choose suitable compute, storage, database, and networking services for common workloads.
-- Apply identity, access, encryption, and security best practices.
-- Estimate cloud costs and apply basic governance controls.
-- Design monitoring, availability, backup, and disaster recovery plans.
-- Prepare for foundational Pearson VUE IT Specialist cloud computing certification topics.
+## Training provider
 
-## Repository Structure
-
-```text
-.
-|-- README.md
-|-- LG-Pearson-Vue-Certified-IT-Specialist-Cloud-Computing.md
-`-- labs/
-    |-- README.md
-    |-- tools.md
-    |-- lab-01-cloud-computing-foundations-certification-path.md
-    |-- lab-02-service-deployment-models-shared-responsibility.md
-    |-- lab-03-cloud-account-region-resource-tag-planning.md
-    |-- lab-04-compute-services-workload-placement.md
-    |-- lab-05-storage-databases-backup-lifecycle.md
-    |-- lab-06-networking-connectivity-dns-load-balancing.md
-    |-- lab-07-identity-access-security-controls.md
-    |-- lab-08-cost-management-governance-compliance.md
-    |-- lab-09-monitoring-availability-incident-response-dr.md
-    `-- lab-10-capstone-cloud-migration-certification-readiness.md
-```
-
-## Notes for Learners
-
-- Do not deploy paid cloud resources unless your instructor explicitly approves.
-- Use calculators and architecture diagrams where live cloud access is not available.
-- Do not publish credentials, keys, or screenshots containing private account details.
-- Save each lab deliverable in your learner folder.
-
+Tertiary Infotech Academy Pte Ltd
+UEN `201200696W`

@@ -1,0 +1,4 @@
+option,control_fit,ops_fit,portability,cost_fit,weighted_score,decision
+IaaS,5,2,5,2,3.65,REJECT
+PaaS,4,4,3,4,3.85,SELECT
+SaaS,2,5,1,5,3.15,REJECT

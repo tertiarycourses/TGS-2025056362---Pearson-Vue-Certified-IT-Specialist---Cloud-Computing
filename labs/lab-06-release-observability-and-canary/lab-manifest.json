@@ -1,0 +1,17 @@
+{
+  "lab_id": 6,
+  "slug": "release-observability-and-canary",
+  "required_files": [
+    "README.md",
+    "README.pdf",
+    "prompt.txt",
+    "data.csv",
+    "evidence.txt",
+    "runner.py",
+    "verify.py",
+    "release-manifest.json",
+    "policy.json",
+    "trace.json",
+    "run-report.json"
+  ]
+}

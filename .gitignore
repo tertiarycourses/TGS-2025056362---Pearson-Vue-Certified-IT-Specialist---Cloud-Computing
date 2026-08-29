@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+courseware/.env
+.claude/
+build/
+qa/
+reference/
+assessment/
+slide_map.json
+courseware/technical-anchor-inventory.csv
+**/__pycache__/
+*.pyc

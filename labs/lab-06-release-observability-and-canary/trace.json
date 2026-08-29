@@ -1,0 +1,15 @@
+{
+  "trace_id": "tr-006",
+  "spans": [
+    {
+      "name": "web",
+      "duration_ms": 40,
+      "status": "OK"
+    },
+    {
+      "name": "database",
+      "duration_ms": 580,
+      "status": "ERROR"
+    }
+  ]
+}

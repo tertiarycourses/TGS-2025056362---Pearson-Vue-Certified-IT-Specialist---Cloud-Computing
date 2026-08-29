@@ -1,0 +1,4 @@
+finding_id,control,risk,monthly_cost,action,owner
+F1,public_storage,critical,0,block public access,security
+F2,admin_role,high,0,reduce scope,identity
+F3,idle_compute,medium,84,schedule shutdown,finops

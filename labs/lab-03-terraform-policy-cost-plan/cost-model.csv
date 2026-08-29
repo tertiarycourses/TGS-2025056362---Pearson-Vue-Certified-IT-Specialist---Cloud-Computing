@@ -1,0 +1,4 @@
+option,monthly_cost_sgd,availability,policy,decision
+small,49,single-zone,PASS,REJECT
+ha,96,multi-zone,PASS,SELECT
+public-db,78,single-zone,FAIL,REJECT

@@ -1,0 +1,11 @@
+{
+  "bundle_hash": "52e2e24b798e44757568df681ff529477065d783d2c220993184675a0f205314",
+  "case_id": "CAP-008",
+  "files": [
+    "findings.json",
+    "repair-plan.json",
+    "post-check.json",
+    "escalation.txt"
+  ],
+  "owner": "security-platform"
+}

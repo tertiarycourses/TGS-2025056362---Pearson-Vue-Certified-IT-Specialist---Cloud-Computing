@@ -1,0 +1,1 @@
+Compare candidate and baseline using error rate, P95 latency, sample size and trace coverage. Return PROMOTE, HOLD or ROLLBACK with explicit thresholds.

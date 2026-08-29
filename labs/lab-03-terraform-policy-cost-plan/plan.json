@@ -1,0 +1,22 @@
+{
+  "change_count": 2,
+  "plan_id": "PLAN-003",
+  "resources": [
+    {
+      "name": "web",
+      "public": false,
+      "tags": {
+        "environment": "lab",
+        "owner": "platform"
+      }
+    },
+    {
+      "name": "database",
+      "public": false,
+      "tags": {
+        "environment": "lab",
+        "owner": "data"
+      }
+    }
+  ]
+}

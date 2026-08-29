@@ -1,0 +1,4 @@
+requirement_id,category,priority,constraint,metric,owner
+R1,availability,must,two failure domains,99.9%,platform
+R2,data,must,Singapore region,0 external copies,security
+R3,cost,should,monthly ceiling,SGD 120,finance
